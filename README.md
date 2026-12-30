@@ -6,6 +6,8 @@ Calm Clouds: slower clouds for Nivalis Nights, in three speeds
 
 **[Download v1.0](https://github.com/RetchERez/Nivalis-Calm-Clouds/releases/latest)** · [Nexus Mods page](https://www.nexusmods.com/nivalisnights/mods/31) · [Legal notice](LEGAL.md)
 
+![Calm Clouds](images/screenshot-1.jpg)
+
 You need your own copy of Nivalis Nights. The game is not included.
 
 ---
